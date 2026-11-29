@@ -26,6 +26,12 @@ train.to_csv("BB_train.csv", index=False)
 val.to_csv("BB_val.csv",   index=False)
 test.to_csv("BB_test.csv",  index=False)
 
-		 			
+BBS_df =BB_df.sample(n=21238).reset_index(drop=True)
 
+train_val, test = train_test_split(BBS_df, test_size=0.10)
+train, val      = train_test_split(train_val, test_size=1/9)
+
+train.to_csv("BBS_train.csv", index=False)
+val.to_csv("BBS_val.csv",   index=False)
+test.to_csv("BBS_test.csv",  index=False)
 							

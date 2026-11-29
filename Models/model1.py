@@ -13,14 +13,18 @@ TEXT_COL  = "title"
 LABEL_COL = "labels"
 
 datasets = {
-    "YTC": {
-        "train": pd.read_csv("Data/YTC_train.csv"),
-        "test":  pd.read_csv("Data/YTC_val.csv"),
-    },
-    "BB": {
-        "train": pd.read_csv("Data/BB_train.csv"),
-        "test":  pd.read_csv("Data/BB_val.csv"),
-    },
+    # "YTC": {
+    #     "train": pd.read_csv("Data/YTC_train.csv"),
+    #     "test":  pd.read_csv("Data/YTC_val.csv"),
+    # },
+    # "BB": {
+    #     "train": pd.read_csv("Data/BB_train.csv"),
+    #     "test":  pd.read_csv("Data/BB_val.csv"),
+    # },
+    "BBS": {
+            "train": pd.read_csv("Data/BBS_train.csv"),
+            "test":  pd.read_csv("Data/BBS_val.csv"),
+        },
 }
 
 C             = 1.0
